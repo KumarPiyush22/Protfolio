@@ -1,0 +1,37 @@
+.skill-bg {
+  background-color: #06002c;
+  color: white;
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.skill-bg .skill-heading h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #75f94c;
+}
+
+.skill-bg p {
+  font-size: 1.2rem;
+  text-align: justify;
+  margin-top: 1%;
+}
+
+.skill-bg .row p {
+  font-weight: 600;
+  text-align: start;
+}
+
+.skill-bg .row h3 {
+  color: #ffc830;
+}
+
+@media screen and (max-width: 600px) {
+  .skill-bg p {
+    font-size: 1rem;
+  }
+
+  .skill-bg .skill-heading h2 {
+    font-size: 2rem;
+  }
+}

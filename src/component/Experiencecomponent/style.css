@@ -1,0 +1,59 @@
+.exp-bg {
+  background-color: #06002c;
+  color: white;
+  padding-top: 2%;
+  padding-bottom: 2%;
+}
+
+.exp-bg h2 {
+  color: #75F94C;
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.exp-bg h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.exp-bg p {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.exp-bg .year p {
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.exp-bg .exp-sec {
+  width: 75%;
+}
+
+@media screen and (max-width: 600px) {
+  .exp-bg h2 {
+    font-size: 2rem;
+  }
+
+  .exp-bg h3 {
+    font-size: 1.2rem;
+  }
+
+  .exp-bg p {
+    font-size: 1rem;
+    text-align: justify;
+  }
+
+  .exp-bg .year p {
+    font-size: 1.2rem;
+  }
+
+  .exp-bg {
+    padding-top: 5%;
+    padding-bottom: 5%;
+  }
+
+  .exp-bg .exp-sec {
+    width: 70%;
+  }
+}

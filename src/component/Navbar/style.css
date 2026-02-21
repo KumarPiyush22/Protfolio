@@ -1,0 +1,21 @@
+.navbar-bg {
+    background-color: #06002C;
+    color: white;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+.navbar-bg .menu ul li {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.navbar-bg .menu ul li:hover {
+    color: #FFC830;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+
+

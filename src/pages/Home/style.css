@@ -1,0 +1,18 @@
+.herosec {
+    background-color: #06002C;
+    color: white;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+.herosec  .heroimg {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+
+}
+.buttonbg{
+    background-color:yellow ;
+    border:none;
+    border-radius:15% ;
+}

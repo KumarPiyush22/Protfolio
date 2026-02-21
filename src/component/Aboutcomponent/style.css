@@ -1,0 +1,44 @@
+.about-sec {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.about-sec .about-pic {
+  display: flex;
+}
+
+.about-sec .about-pic img {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 5px solid #75f94c;
+}
+
+.about-sec .about-title h2 {
+  color: #1d154a;
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.about-sec .about-title p {
+  font-size: 1.2rem;
+  color: #06002c;
+}
+
+@media screen and (max-width: 600px) {
+  .about-sec {
+    margin-top: 10%;
+    margin-bottom: 10%;
+  }
+
+  .about-sec .about-title h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 5%;
+  }
+
+  .about-sec .about-title p {
+    font-size: 1rem;
+    text-align: justify;
+  }
+}

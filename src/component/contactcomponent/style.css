@@ -1,0 +1,40 @@
+.contact-bg {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.contact-bg h2 {
+  color: #ffc830;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 3%;
+}
+
+.contact-bg p {
+  font-size: 1.5rem;
+  color: #06002c;
+  margin-bottom: 0px;
+}
+
+.contact-bg .inf-bg i {
+  font-size: 2rem;
+  color: #06002c;
+}
+
+.contact-bg .inf-bg {
+  margin-bottom: 1%;
+}
+
+@media screen and (max-width: 600px) {
+  .contact-bg h2 {
+    font-size: 2rem;
+  }
+
+  .contact-bg p {
+    font-size: 1.2rem;
+  }
+
+  .contact-bg .inf-bg i {
+    font-size: 1.5rem;
+  }
+}
