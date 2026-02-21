@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/myprotfolio/static/css/main.9ac540e3.css",
+    "main.js": "/myprotfolio/static/js/main.835f730e.js",
+    "static/js/453.58eaee22.chunk.js": "/myprotfolio/static/js/453.58eaee22.chunk.js",
+    "static/media/23CSE173.jpg": "/myprotfolio/static/media/23CSE173.a277b1654cdf949ec43e.jpg",
+    "static/media/product-design.png": "/myprotfolio/static/media/product-design.2c80a6833e675e085134.png",
+    "static/media/interactive-design.png": "/myprotfolio/static/media/interactive-design.35664ff22041dab4b24e.png",
+    "static/media/uiux-design.png": "/myprotfolio/static/media/uiux-design.cfe3328dcea5f2c0115d.png",
+    "index.html": "/myprotfolio/index.html",
+    "main.9ac540e3.css.map": "/myprotfolio/static/css/main.9ac540e3.css.map",
+    "main.835f730e.js.map": "/myprotfolio/static/js/main.835f730e.js.map",
+    "453.58eaee22.chunk.js.map": "/myprotfolio/static/js/453.58eaee22.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ac540e3.css",
+    "static/js/main.835f730e.js"
+  ]
+}
